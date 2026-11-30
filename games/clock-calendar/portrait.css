@@ -60,6 +60,7 @@ img { display: block; max-width: 100%; object-fit: contain; pointer-events: none
   background-position: center top;
 }
 .town-top { display: flex; justify-content: space-between; align-items: center; }
+.town-top .sound-toggle { margin-inline-start: auto; }
 .town-title { margin: clamp(10px,2dvh,24px) auto 0; text-align: center; }
 .town-title h1 {
   color: #fff5d2; font-size: clamp(2.3rem,10.4vw,3.9rem); font-weight: 700; line-height: .98;

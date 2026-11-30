@@ -1,4 +1,5 @@
 import {mergeGameSave} from './saveState.js';
+import {finishLaunch, loadLaunchScene, setLaunchProgress, showLaunchError} from './launch.js';
 // Browser-hosted replacement for the small platform services these games use.
 // Every asset resolves within this repository. No account or remote API is needed.
 const gameURL = new URL('./', location.href);
@@ -8,10 +9,11 @@ let memoryState = null;
 let muted = false;
 let engine = null;
 const status = document.createElement('div');
+const illustratedLaunch = Boolean(document.querySelector('.game-launch'));
 status.className = 'boot-status';
 status.setAttribute('role', 'status');
 status.innerHTML = '<span class="boot-sprout" aria-hidden="true">✦</span><p>Getting your adventure ready…</p>';
-document.body.append(status);
+if (!illustratedLaunch) document.body.append(status);
 
 function notify(type, detail = {}) {
   if (parent !== window) parent.postMessage({ source: 'little-world-game', type, ...detail }, location.origin);
@@ -29,6 +31,10 @@ function setMuted(value) {
 }
 function fail(error) {
   console.error('Game could not start:', error);
+  if (showLaunchError()) {
+    notify('error');
+    return;
+  }
   status.replaceChildren();
   const title = document.createElement('p'); title.textContent = 'Let’s try that again.';
   const button = document.createElement('button'); button.textContent = 'Try again'; button.onclick = () => location.reload();
@@ -43,9 +49,11 @@ window.addEventListener('message', event => {
 });
 
 try {
+  setLaunchProgress(10);
   const responses = await Promise.all(['asset_map.json', 'game_config.json'].map(path => fetch(new URL(path, gameURL))));
   if (responses.some(response => !response.ok)) throw Error('Missing game files');
   const [assets, config] = await Promise.all(responses.map(response => response.json()));
+  setLaunchProgress(23);
   for (const asset of Object.values(assets)) {
     for (const field of ['url', 'opus_url']) if (asset[field]) asset[field] = new URL(asset[field], gameURL).href;
   }
@@ -79,7 +87,8 @@ try {
   if(fieldGuide){
     const {startCamouflage}=await import('../games/animal-mayhem/src/camouflage.js');
     try{muted=localStorage.getItem('little-world:muted')==='true';}catch{}
-    await startCamouflage();
+    await startCamouflage((loaded, total) => setLaunchProgress(28 + 36 * loaded / total));
+    await loadLaunchScene(document.querySelector('.camouflage'));
     notify('layout',{wide:true});
   }
   else if(slug==='animal-mayhem'&&query.has('rescue')){const {startSafari}=await import('../games/animal-mayhem/safari.js');await startSafari(window.lib);notify('layout',{wide:true});}
@@ -88,6 +97,7 @@ try {
   engine = window.__ANIMAL_GAME || window.__CLOCK_GAME || window.__SPROUT_GAME;
   setMuted(muted);
   status.hidden = true;
+  finishLaunch();
   notify('ready');
   // Pause animal sound when the browser is hidden; resume only sounds that were playing.
   let pausedSounds = [];

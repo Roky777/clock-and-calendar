@@ -34,7 +34,7 @@ export function townView(save,tab,muted){
   const trips=tab==='days';
   return `<section class="town-screen">
     <div class="town-backdrop" style="--scene:url('${artURL('portrait_town')}')"></div>
-    <header class="town-top"><a href="./" class="control circle" aria-label="Restart game">‹</a>${soundControl(muted)}</header>
+    <header class="town-top">${soundControl(muted)}</header>
     <div class="town-title"><h1>Clock &amp;<br>Calendar Town</h1></div>
     <div class="town-menu">
       <div class="menu-tabs" role="group" aria-label="Choose an activity type">

@@ -3,6 +3,7 @@ import {MONTHS} from './calendarLogic.js';
 import {initBgMusic,setAudioMuted,sfx,stopBgMusic,unlockAudio} from './audio.js';
 import {beginTask,canDeliver,correctChoice,findJourney,moveBoard,normalizedPlan,nudgeTime,ordering,putInOrder,turnMonth} from './portrait-plan.js?play=4';
 import {art,finishView,installArt,resultView,routeView,taskView,toppingMark,townView} from './portrait-view.js?play=4';
+import {finishLaunch, loadLaunchScene, setLaunchProgress, showLaunchError} from '../../../shared/launch.js';
 
 const query=new URLSearchParams(location.search);
 const root=document.querySelector('#game-root');
@@ -21,16 +22,21 @@ if(query.has('classic')||query.has('tracks')){
   await startClassic(query.has('tracks'));
 }else{
   try{
+    setLaunchProgress(16);
     const response=await fetch('./asset_map.json',{cache:'no-cache'});
     if(!response.ok)throw new Error('Town artwork missing');
     mount(await response.json());
+    setLaunchProgress(55);
+    await loadLaunchScene(root, [], 55);
+    finishLaunch();
   }catch(error){
     console.error(error);
-    root.innerHTML='<p class="startup">The town couldn’t open. <a href="./">Try again</a></p>';
+    if(!showLaunchError())root.innerHTML='<p class="startup">The town couldn’t open. <a href="./">Try again</a></p>';
   }
 }
 
 async function startClassic(tracks){
+  setLaunchProgress(12);
   document.body.classList.add('classic-clock');
   window.__CLOCK_TRACKS=tracks;
   root.replaceChildren();
@@ -45,7 +51,7 @@ async function startClassic(tracks){
     await import('../../../shared/boot.js');
   }catch(error){
     console.error(error);
-    root.innerHTML='<p class="startup">The train couldn’t open. <a href="./">Back to town</a></p>';
+    if(!showLaunchError())root.innerHTML='<p class="startup">The train couldn’t open. <a href="./">Back to town</a></p>';
   }
 }
 

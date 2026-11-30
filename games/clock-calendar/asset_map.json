@@ -1,0 +1,1126 @@
+{
+  "bakery_bg": {
+    "url": "../../assets/generated/df03d072b034fd69d394.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      720,
+      1280
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view",
+    "size_hint": "background"
+  },
+  "chef_coco": {
+    "url": "../../assets/generated/a2deb0634e69c6f94c1b.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      425,
+      986
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view",
+    "size_hint": "character"
+  },
+  "pink_oven": {
+    "url": "../../assets/generated/b39d1b5d941c626688d2.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view",
+    "size_hint": "prop"
+  },
+  "cupcake": {
+    "url": "../../assets/generated/e8ecc58141e1111d5823.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      671,
+      885
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view",
+    "size_hint": "prop"
+  },
+  "clock_case": {
+    "url": "../../assets/generated/79631e6f045697ce2f25.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view",
+    "size_hint": "prop"
+  },
+  "candy_flower": {
+    "url": "../../assets/generated/d79ef4b986da71b52af1.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      720,
+      720
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view",
+    "size_hint": "prop"
+  },
+  "sugar_stars": {
+    "url": "../../assets/generated/153d044e9e0694f9168f.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      1024,
+      1024
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view",
+    "size_hint": "prop"
+  },
+  "blueberries": {
+    "url": "../../assets/generated/f2bc991b575b41d31330.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      720,
+      720
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view",
+    "size_hint": "prop"
+  },
+  "town_map": {
+    "url": "../../assets/generated/4aba9905c1ad1b62be4b.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      720,
+      1280
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "top-down",
+    "size_hint": "background"
+  },
+  "morning_bg": {
+    "url": "../../assets/generated/ee718d3b97d83b2bb160.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      720,
+      1280
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view",
+    "size_hint": "background"
+  },
+  "routine_machine": {
+    "url": "../../assets/generated/9b9185eb2713940cb704.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      1265,
+      900
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view",
+    "size_hint": "prop"
+  },
+  "ticky": {
+    "url": "../../assets/generated/423721b2abf09c71c630.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      876,
+      950
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view",
+    "size_hint": "character"
+  },
+  "tiko": {
+    "url": "../../assets/generated/c5c19a9983ca1ed4dac0.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      726,
+      959
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view",
+    "size_hint": "character"
+  },
+  "sleepy_bear": {
+    "url": "../../assets/generated/91cf897db693c96354c3.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      660,
+      922
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view",
+    "size_hint": "character"
+  },
+  "routine_wake": {
+    "url": "../../assets/generated/1266a6041e5ebda1a66a.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      512,
+      512
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view",
+    "size_hint": "icon"
+  },
+  "routine_dress": {
+    "url": "../../assets/generated/666fdc725fb4f3070fc5.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      817,
+      822
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view",
+    "size_hint": "icon"
+  },
+  "routine_breakfast": {
+    "url": "../../assets/generated/79b7de18b0c6f7068619.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      512,
+      512
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view",
+    "size_hint": "icon"
+  },
+  "routine_brush": {
+    "url": "../../assets/generated/fd50a5ff67c6e28e4ebf.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      512,
+      512
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view",
+    "size_hint": "icon"
+  },
+  "day_sun": {
+    "url": "../../assets/generated/43844480b38fe7470649.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      928,
+      920
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view",
+    "size_hint": "icon"
+  },
+  "night_moon": {
+    "url": "../../assets/generated/1a818030360707e18e3e.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      814,
+      898
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view",
+    "size_hint": "icon"
+  },
+  "bear_awake": {
+    "url": "../../assets/generated/396b2e76586bc4e92554.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      713,
+      965
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view",
+    "size_hint": "character"
+  },
+  "point_hand": {
+    "url": "../../assets/generated/65adf0ed66f233a84fd1.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      812,
+      754
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view",
+    "size_hint": "prop"
+  },
+  "title_bg": {
+    "url": "../../assets/generated/df4ade46736c40bac715.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      720,
+      1280
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view",
+    "size_hint": "background"
+  },
+  "place_home": {
+    "url": "../../assets/generated/539751590a0bf18b11fe.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      812,
+      780
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view",
+    "size_hint": "icon"
+  },
+  "place_tower": {
+    "url": "../../assets/generated/6ad336dc10f9d3ec43b7.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      301,
+      987
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view",
+    "size_hint": "icon"
+  },
+  "place_school": {
+    "url": "../../assets/generated/c0986cd190b1ed594ef0.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      913,
+      930
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view",
+    "size_hint": "icon"
+  },
+  "place_bakery": {
+    "url": "../../assets/generated/5870c12c02e122d08aa6.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      784,
+      867
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view",
+    "size_hint": "icon"
+  },
+  "school_bg": {
+    "url": "../../assets/generated/fb67a924cc367ad6c0fc.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      720,
+      1280
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view",
+    "size_hint": "background"
+  },
+  "tower_bg": {
+    "url": "../../assets/generated/1708b441cb3beca791ca.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      720,
+      1280
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view",
+    "size_hint": "background"
+  },
+  "home_bg": {
+    "url": "../../assets/generated/e97a5b7099258430fe4e.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      720,
+      1280
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view",
+    "size_hint": "background"
+  },
+  "routine_bath": {
+    "url": "../../assets/generated/40e270b63c0d1bede6cd.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      834,
+      715
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view",
+    "size_hint": "icon"
+  },
+  "routine_sleep": {
+    "url": "../../assets/generated/ecb657a376c8b4bf5579.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      841,
+      852
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view",
+    "size_hint": "icon"
+  },
+  "routine_dinner": {
+    "url": "../../assets/generated/76f1de60d28b5aa2b3a4.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      828,
+      615
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view",
+    "size_hint": "icon"
+  },
+  "routine_school": {
+    "url": "../../assets/generated/cccee437229e45099d98.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      512,
+      512
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view",
+    "size_hint": "icon"
+  },
+  "routine_socks": {
+    "url": "../../assets/generated/b186c5d04d44605ba8e0.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      780,
+      755
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view",
+    "size_hint": "icon"
+  },
+  "routine_shoes": {
+    "url": "../../assets/generated/ec3965e7598f99df122a.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      856,
+      685
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view",
+    "size_hint": "icon"
+  },
+  "tower_bird": {
+    "url": "../../assets/generated/6cf080ebe59fb39091de.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      885,
+      903
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view",
+    "size_hint": "character"
+  },
+  "ui_wood_plaque": {
+    "url": "../../assets/generated/188756a4fd2b9b71b1f5.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      1297,
+      489
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view",
+    "size_hint": "prop"
+  },
+  "ui_parchment_card": {
+    "url": "../../assets/generated/729235b86e8c7dc964ee.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      767,
+      832
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view",
+    "size_hint": "prop"
+  },
+  "ui_green_button": {
+    "url": "../../assets/generated/6d7ea679c18b2ef237cc.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      1028,
+      545
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view",
+    "size_hint": "prop"
+  },
+  "ui_wicker_basket": {
+    "url": "../../assets/generated/737d1a4ada02a9699859.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      844,
+      763
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view",
+    "size_hint": "prop"
+  },
+  "ui_wood_board": {
+    "url": "../../assets/generated/a1092a6f9db3966a74e4.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      1235,
+      863
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view",
+    "size_hint": "prop"
+  },
+  "ui_fg_leaves": {
+    "url": "../../assets/generated/d7ce62085cb8d0ae54fe.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      584,
+      815
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view",
+    "size_hint": "prop"
+  },
+  "ui_picture_frame": {
+    "url": "../../assets/generated/c68ee2222ff8d4dddd8a.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      811,
+      881
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view",
+    "size_hint": "prop"
+  },
+  "ui_train_car": {
+    "url": "../../assets/generated/f99eda08394d72714661.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      1290,
+      811
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view",
+    "size_hint": "prop"
+  },
+  "ui_chalkboard": {
+    "url": "../../assets/generated/330ce86c556aae3639d4.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      1312,
+      771
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view",
+    "size_hint": "prop"
+  },
+  "ui_speech_bubble": {
+    "url": "../../assets/generated/61f78c63cc79f16ca66c.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      1110,
+      829
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view",
+    "size_hint": "prop"
+  },
+  "ui_woven_tray": {
+    "url": "../../assets/generated/239057ee5f1bd6761154.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      1320,
+      593
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view",
+    "size_hint": "prop"
+  },
+  "ui_train_engine": {
+    "url": "../../assets/generated/f28825b36786085170b2.webp",
+    "type": "image",
+    "prompt": null,
+    "description": null,
+    "subtype": null,
+    "aspect_ratio": [
+      896,
+      739
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null,
+    "view": "front-view",
+    "size_hint": "prop"
+  },
+  "ticky_pop": {
+    "url": "../../assets/generated/d2432e0177eef666540d.webp",
+    "type": "image",
+    "prompt": "Production-quality original 2D children's learning-game mascot, a super-cute cheerful yellow alarm-clock character called Ticky. Bold crisp dark charcoal outlines, flat bright colors with only minimal clean cel shading, white round clock face, yellow case, orange twin alarm bells, red hour hand and blue minute hand near upper half, two expressive large shiny black cartoon eyes and a warm open smile in lower half, soft orange cheeks, small white gloves, playful dark legs and blue rounded sneakers. Friendly appealing proportions, round clock body, complete hands and shoes fully visible, confident welcoming pose with one glove waving. Like a polished flat vector preschool mobile game, clean readable silhouette, no painterly texture, no photorealism, no 3D render, no gradients, no neon glows. Transparent background, no shadow outside character, no text, no number labels on clock face. Full character centered with generous transparent margin, square canvas.",
+    "description": "Production-quality original 2D children's learning-game mascot, a super-cute cheerful yellow alarm-clock character called Ticky. Bold crisp dark charcoal outlines, flat bright colors with only minimal clean cel shading, white round clock face, yellow case, orange twin alarm bells, red hour hand and blue minute hand near upper half, two expressive large shiny black cartoon eyes and a warm open smile in lower half, soft orange cheeks, small white gloves, playful dark legs and blue rounded sneakers. Friendly appealing proportions, round clock body, complete hands and shoes fully visible, confident welcoming pose with one glove waving. Like a polished flat vector preschool mobile game, clean readable silhouette, no painterly texture, no photorealism, no 3D render, no gradients, no neon glows. Transparent background, no shadow outside character, no text, no number labels on clock face. Full character centered with generous transparent margin, square canvas.",
+    "subtype": "character",
+    "aspect_ratio": [
+      1068,
+      1186
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "coco_pop": {
+    "url": "../../assets/generated/3c1813cc6ccd85ec9d09.webp",
+    "type": "image",
+    "prompt": "Production-quality original flat 2D cartoon character for the same preschool clock game as the reference mascot: a friendly round brown teddy-bear baker with a tall white chef hat, mint apron, small warm pink cheeks, shiny expressive black eyes with white highlights and an inviting open smile; full round body, two small rounded paws, short legs and red shoes, one paw holding a small wooden spoon, front three-quarter view, cute compact proportions. Match the reference image finish precisely: bold clean dark-charcoal outlines of even weight, bright clear color fills, minimal clean cel shading, appealing expressive face, crisp vector-like edges. No 3D, no painterly texture, no photorealism. Entire character visible and centered in a square canvas with generous transparent margin. Transparent background, no scenery, no text, no logo.",
+    "description": "Production-quality original flat 2D cartoon character for the same preschool clock game as the reference mascot: a friendly round brown teddy-bear baker with a tall white chef hat, mint apron, small warm pink cheeks, shiny expressive black eyes with white highlights and an inviting open smile; full round body, two small rounded paws, short legs and red shoes, one paw holding a small wooden spoon, front three-quarter view, cute compact proportions. Match the reference image finish precisely: bold clean dark-charcoal outlines of even weight, bright clear color fills, minimal clean cel shading, appealing expressive face, crisp vector-like edges. No 3D, no painterly texture, no photorealism. Entire character visible and centered in a square canvas with generous transparent margin. Transparent background, no scenery, no text, no logo.",
+    "subtype": "character",
+    "aspect_ratio": [
+      630,
+      906
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "tiko_pop": {
+    "url": "../../assets/generated/8c4191b571d7b32c8f88.webp",
+    "type": "image",
+    "prompt": "Production-quality original flat 2D cartoon character for the same preschool clock game as the reference mascot: a charming small blue cartoon bird, yellow-orange beak and little orange feet, round compact body, expressive shiny black eyes with white highlights, friendly open-wing pose, a small pale-blue belly, front three-quarter view, cute rounded proportions. Match the reference image finish precisely: bold clean dark-charcoal outlines of even weight, bright clear color fills, minimal clean cel shading, appealing expressive face, crisp vector-like edges. No 3D, no painterly texture, no photorealism. Entire character visible and centered in a square canvas with generous transparent margin. Transparent background, no scenery, no text, no logo.",
+    "description": "Production-quality original flat 2D cartoon character for the same preschool clock game as the reference mascot: a charming small blue cartoon bird, yellow-orange beak and little orange feet, round compact body, expressive shiny black eyes with white highlights, friendly open-wing pose, a small pale-blue belly, front three-quarter view, cute rounded proportions. Match the reference image finish precisely: bold clean dark-charcoal outlines of even weight, bright clear color fills, minimal clean cel shading, appealing expressive face, crisp vector-like edges. No 3D, no painterly texture, no photorealism. Entire character visible and centered in a square canvas with generous transparent margin. Transparent background, no scenery, no text, no logo.",
+    "subtype": "character",
+    "aspect_ratio": [
+      669,
+      758
+    ],
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "illustrated_buildings_v2": {
+    "url": "../../assets/generated/021f724dc17c6c9642e9.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Original illustrated cartoon buildings atlas for Clock & Calendar Town, version 2.",
+    "subtype": "object",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "illustrated_rooms_v2": {
+    "url": "../../assets/generated/5a53ea3946ad26c02b29.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Original illustrated cartoon rooms atlas for Clock & Calendar Town, version 2.",
+    "subtype": "background",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "illustrated_routines_v2": {
+    "url": "../../assets/generated/5c614e646b72bb88383c.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Original illustrated cartoon routines atlas for Clock & Calendar Town, version 2.",
+    "subtype": "object",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "illustrated_ui_v2": {
+    "url": "../../assets/generated/e8af66327ac9604d0414.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Original illustrated cartoon ui atlas for Clock & Calendar Town, version 2.",
+    "subtype": "ui",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "illustrated_map_v2": {
+    "url": "../../assets/generated/76fe1eb6e503fde1491d.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Original illustrated cartoon map atlas for Clock & Calendar Town, version 2.",
+    "subtype": "background",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "illustrated_props_v2": {
+    "url": "../../assets/generated/14a9a05f11313e2e6777.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Original illustrated cartoon props atlas for Clock & Calendar Town, version 2.",
+    "subtype": "object",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "illustrated_school_v2": {
+    "url": "../../assets/generated/1f6764cbd072c085d49e.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Matching illustrated school wagons, sorting basket, picture-card and calendar frames.",
+    "subtype": "object",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "illustrated_map_v3": {
+    "url": "../../assets/generated/06d922b32ba78fb9d13b.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Calmer matching cartoon map backdrop with open playing space and reduced decoration.",
+    "subtype": "background",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "illustrated_rooms_v3": {
+    "url": "../../assets/generated/a4b8ed31701fd08aa2f2.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Calmer matching cartoon rooms backdrop with open playing space and reduced decoration.",
+    "subtype": "background",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "illustrated_symbols_v4": {
+    "url": "../../assets/generated/6c28ba593667acecbdcd.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Polished matching cartoon symbols for picture-led play without reading-dependent controls.",
+    "subtype": "object",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "illustrated_rooms_v4": {
+    "url": "../../assets/generated/425e33f7bee5375c413a.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Polished matching cartoon rooms for picture-led play without reading-dependent controls.",
+    "subtype": "background",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "illustrated_train_toys": {
+    "url": "../../assets/generated/1901e96ecd2eb2e23bbd.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Day Train Adventure: cohesive illustrated toys",
+    "subtype": "object",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "illustrated_train_meadow": {
+    "url": "../../assets/generated/bdab0221deb228b69ee9.webp",
+    "type": "image",
+    "prompt": null,
+    "description": "Day Train Adventure: cohesive illustrated meadow",
+    "subtype": "background",
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": null,
+    "animation": null
+  },
+  "bg_music": {
+    "url": "../../assets/generated/0b04efcb659e0a685d50.mp3",
+    "type": "audio",
+    "prompt": null,
+    "description": "Warm, gentle, timeless children's storybook instrumental background music loop",
+    "subtype": null,
+    "aspect_ratio": null,
+    "compression_suggestion": "original",
+    "duration_secs": null,
+    "loop": null,
+    "opus_url": "../../assets/generated/ce3516e7442feaccb9b6.ogg",
+    "animation": null
+  },
+  "portrait_town": {"url": "./portrait-assets/clock-square.png"},
+  "portrait_dial": {"url": "./portrait-assets/brass-clock.png"},
+  "portrait_school_story": {"url": "./portrait-assets/school-story.png"},
+  "portrait_market_story": {"url": "./portrait-assets/market-story.png"},
+  "portrait_birthday_story": {"url": "./portrait-assets/birthday-story.png"},
+  "portrait_home": {"url": "./portrait-assets/story-house.png"},
+  "portrait_tower": {"url": "./portrait-assets/clock-workroom.png"},
+  "portrait_school": {"url": "./portrait-assets/school-room.png"},
+  "portrait_bakery": {"url": "./portrait-assets/baking-nook.png"},
+  "portrait_station": {"url": "./portrait-assets/day-platform.png"},
+  "portrait_station_deck": {"url": "./portrait-assets/station-deck.png"},
+  "portrait_calendar_desk": {"url": "./portrait-assets/calendar-desk.png"}
+}

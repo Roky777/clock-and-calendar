@@ -1,0 +1,8 @@
+@font-face{font-family:Fredoka;src:url('../assets/vendor/fredoka-600.woff2') format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:Fredoka;src:url('../assets/vendor/fredoka-700.woff2') format('woff2');font-weight:700;font-display:swap}
+*{box-sizing:border-box}canvas{display:block;touch-action:none}button{font:700 1.1rem Fredoka,sans-serif}
+.boot-status{position:fixed;inset:0;z-index:10000;background:#10131d;display:flex;align-items:center;justify-content:center;flex-direction:column;color:#eee9fa;font:600 20px Fredoka,sans-serif;text-align:center;padding:24px}
+.boot-status[hidden]{display:none}.boot-sprout{color:#db8854;font-size:64px;animation:turn 3s ease-in-out infinite}.boot-status button{border:0;border-radius:24px;background:#28664e;color:white;padding:18px 32px;cursor:pointer}
+@keyframes turn{50%{transform:rotate(90deg) scale(1.12)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+
+html,body{background-color:#10131d!important}

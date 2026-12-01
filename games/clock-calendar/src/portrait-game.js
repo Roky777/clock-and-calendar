@@ -1,4 +1,4 @@
-import {coachHand, createCoach} from '../../../shared/coach.js';
+import {coachHand, createCoach} from '../../../shared/coach.js?v=2';
 import {dragTime,formatDigital,handAngles,pointerAngle,snapTime,wrapDial} from './clockMath.js';
 import {MONTHS} from './calendarLogic.js';
 import {initBgMusic,setAudioMuted,sfx,stopBgMusic,unlockAudio} from './audio.js';
@@ -72,6 +72,9 @@ function mount(assets){
   const announce=message=>{live.textContent=message;};
 
   const coach=createCoach('clock');
+  const timeLesson=task=>task.board?'first-'+task.type+'-board':{
+    clock:'first-clock',date:'first-date',duration:'first-timer',part:task.bedtime?'first-bedtime':undefined
+  }[task.type];
   function teachTask(){
     if(screen!=='task')return coach.hide();
     if(ordering(task)){
@@ -79,13 +82,32 @@ function mount(assets){
       if(!next)return coach.hide();
       const target=selected===next.id?'[data-slot]:not(:disabled)':`[data-item="${next.id}"]`;
       return coach.show('first-order',root.querySelector(target),
-        selected===next.id?'Tap the empty spot.':'Tap the picture that goes first.');
+        selected===next.id?'Drag the picture here or tap the empty spot.':'Choose what comes first. You can tap or drag it.');
     }
     if(task.type==='clock'){
       const ready=correctChoice(task,state);
       const control=ready?'[data-action="confirm"]':'[data-dial]';
       const prompt=ready?'Tap Set clock.':task.step===60?'Drag the short hand to the hour.':'Drag a hand, or use − and +.';
       return coach.show('first-clock',root.querySelector(control),prompt);
+    }
+    if(task.board||task.bedtime||task.type==='duration'){
+      const ready=correctChoice(task,state);
+      const button=ready?'[data-action="confirm"]':task.bedtime?'[data-action="advance-sky"]':
+        task.board?`[data-action="board-turn"][data-value="${task.shift===-1?-1:1}"]`:
+        `[data-action="nudge"][data-value="${state.time>task.target?-1:1}"]`;
+      const target=root.querySelector(button);
+      const prompt=ready?`Tap ${target?.textContent.trim()}.`:task.bedtime?'Tap to watch day turn into night.':
+        task.board?(task.type==='day'?'Tap the arrow to change the day.':'Tap the arrow to turn the month.'):
+        'Each tap changes the timer by five minutes.';
+      return coach.show(timeLesson(task),target,prompt);
+    }
+    if(task.type==='date'){
+      const current=state.month[0]*12+state.month[1];
+      const goal=task.answer[0]*12+task.answer[1];
+      const target=current===goal?root.querySelector('.calendar-grid'):
+        root.querySelector(`[data-action="month"][data-value="${goal>current?1:-1}"]`);
+      return coach.show('first-date',target,current===goal?'Find the day and tap its number.':
+        'Tap the arrow to turn to the right month.',current!==goal);
     }
     coach.hide();
   }
@@ -161,7 +183,7 @@ function mount(assets){
 
   function check(value){
     if(correctChoice(task,state,value)){
-      if(task.type==='clock')coach.complete('first-clock');
+      coach.complete(timeLesson(task));
       return finishTask();
     }
     if(task.board)return showStatus(task.type==='day'?'Look for the day after '+task.reference+'.':'Look for the month after '+task.reference+'.');

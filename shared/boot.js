@@ -1,5 +1,5 @@
 import {mergeGameSave} from './saveState.js';
-import {finishLaunch, loadLaunchScene, setLaunchProgress, showLaunchError} from './launch.js';
+import {finishLaunch, setLaunchProgress, showLaunchError} from './launch.js?v=2';
 // Browser-hosted replacement for the small platform services these games use.
 // Every asset resolves within this repository. No account or remote API is needed.
 const gameURL = new URL('./', location.href);
@@ -50,9 +50,13 @@ window.addEventListener('message', event => {
 
 try {
   setLaunchProgress(10);
-  const responses = await Promise.all(['asset_map.json', 'game_config.json'].map(path => fetch(new URL(path, gameURL))));
-  if (responses.some(response => !response.ok)) throw Error('Missing game files');
-  const [assets, config] = await Promise.all(responses.map(response => response.json()));
+  const query=new URLSearchParams(location.search);
+  const fieldGuide=slug==='animal-mayhem'&&!['arcade','rescue'].some(key=>query.has(key));
+  const [assets, config] = fieldGuide ? [{}, {}] : await Promise.all(['asset_map.json', 'game_config.json'].map(async path => {
+    const response = await fetch(new URL(path, gameURL));
+    if (!response.ok) throw Error('Missing ' + path);
+    return response.json();
+  }));
   setLaunchProgress(23);
   for (const asset of Object.values(assets)) {
     for (const field of ['url', 'opus_url']) if (asset[field]) asset[field] = new URL(asset[field], gameURL).href;
@@ -77,18 +81,15 @@ try {
     },
     haptics: { play: () => {}, start: () => {}, stop: () => {} },
   };
-  await document.fonts.ready;
-  const query=new URLSearchParams(location.search);
-  const fieldGuide=slug==='animal-mayhem'&&!['arcade','rescue'].some(key=>query.has(key));
+  if(!fieldGuide)await document.fonts.ready;
   if(!fieldGuide)await import(new URL(slug === 'animal-mayhem' ? 'park.js' : 'game.js', gameURL));
   if(slug==='clock-calendar'&&window.__CLOCK_TRACKS)window.__ENTRY_PLACE='train';
   else if(slug!=='animal-mayhem'){notify('layout',{wide:slug!=='clock-calendar'});status.hidden=true;const {chooseActivity}=await import('./activityMenu.js');await chooseActivity(slug,assets);}
   const arcade=query.get('arcade')||window.__ENTRY_ARCADE;
   if(fieldGuide){
-    const {startCamouflage}=await import('../games/animal-mayhem/src/camouflage.js');
+    const {startCamouflage}=await import('../games/animal-mayhem/src/camouflage.js?launch=2');
     try{muted=localStorage.getItem('little-world:muted')==='true';}catch{}
     await startCamouflage((loaded, total) => setLaunchProgress(28 + 36 * loaded / total));
-    await loadLaunchScene(document.querySelector('.camouflage'));
     notify('layout',{wide:true});
   }
   else if(slug==='animal-mayhem'&&query.has('rescue')){const {startSafari}=await import('../games/animal-mayhem/safari.js');await startSafari(window.lib);notify('layout',{wide:true});}

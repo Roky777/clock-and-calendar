@@ -2,8 +2,8 @@ import {dragTime,formatDigital,handAngles,pointerAngle,snapTime,wrapDial} from '
 import {MONTHS} from './calendarLogic.js';
 import {initBgMusic,setAudioMuted,sfx,stopBgMusic,unlockAudio} from './audio.js';
 import {beginTask,canDeliver,correctChoice,findJourney,moveBoard,normalizedPlan,nudgeTime,ordering,putInOrder,turnMonth} from './portrait-plan.js?play=4';
-import {art,finishView,installArt,resultView,routeView,taskView,toppingMark,townView} from './portrait-view.js?play=4';
-import {finishLaunch, loadLaunchScene, setLaunchProgress, showLaunchError} from '../../../shared/launch.js';
+import {art,finishView,installArt,portraitAssetURLs,resultView,routeView,taskView,toppingMark,townView} from './portrait-view.js?play=5';
+import {finishLaunch, loadLaunchScene, setLaunchProgress, showLaunchError} from '../../../shared/launch.js?v=2';
 
 const query=new URLSearchParams(location.search);
 const root=document.querySelector('#game-root');
@@ -23,12 +23,13 @@ if(query.has('classic')||query.has('tracks')){
 }else{
   try{
     setLaunchProgress(16);
-    const response=await fetch('./asset_map.json',{cache:'no-cache'});
+    const response=await fetch('./asset_map.json');
     if(!response.ok)throw new Error('Town artwork missing');
     mount(await response.json());
     setLaunchProgress(55);
-    await loadLaunchScene(root, [], 55);
+    await loadLaunchScene(root, portraitAssetURLs(), 55, ['600 1em Fredoka', '700 1em Fredoka']);
     finishLaunch();
+    if(window.parent!==window)window.parent.postMessage({source:'little-world-game',type:'ready'},location.origin);
   }catch(error){
     console.error(error);
     if(!showLaunchError())root.innerHTML='<p class="startup">The town couldn’t open. <a href="./">Try again</a></p>';
@@ -48,7 +49,7 @@ async function startClassic(tracks){
       script.onerror=reject;
       document.head.append(script);
     });
-    await import('../../../shared/boot.js');
+    await import('../../../shared/boot.js?launch=2');
   }catch(error){
     console.error(error);
     if(!showLaunchError())root.innerHTML='<p class="startup">The train couldn’t open. <a href="./">Back to town</a></p>';
@@ -405,6 +406,5 @@ function mount(assets){
     if(event.data.type==='mute')setMute(event.data.muted);
   });
   window.showGameMenu=toTown;
-  if(window.parent!==window)window.parent.postMessage({source:'little-world-game',type:'ready'},location.origin);
   render();
 }

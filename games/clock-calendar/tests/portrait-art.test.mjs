@@ -12,11 +12,11 @@ test('portrait art works with a cached classic asset manifest',async()=>{
     ...DAYS_OUT.map(day=>day.art),...Object.values(PLACES).map(place=>place.background)]);
   for(const id of ids){
     const url=new URL(artURL(id));
-    assert.match(url.pathname,/\/portrait-assets\/[^/]+\.png$/);
+    assert.match(url.pathname,/\/portrait-assets\/[^/]+\.webp$/);
     await access(url);
   }
   const menu=townView({checkpoints:{},scores:{}},'days',false);
-  assert.match(menu,/clock-square\.png/);
+  assert.match(menu,/clock-square\.webp/);
   assert.equal([...menu.matchAll(/class="trip-art"/g)].length,3);
   assert.equal(artURL('place_tower'),classic.place_tower.url);
 });

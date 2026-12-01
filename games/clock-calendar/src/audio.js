@@ -15,6 +15,7 @@ export function initBgMusic(url, volume = 0.22) {
       bgAudio = null;
     }
     bgAudio = new Audio(url);
+    bgAudio.preload = 'auto';
     bgAudio.loop = true;
     bgAudio.volume = volume;
     if (unlocked && !muted) {

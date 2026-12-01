@@ -1,6 +1,6 @@
 import {MONTHS,buildMonthGrid} from './calendarLogic.js';
 import {formatDigital,handAngles} from './clockMath.js';
-import {DAYS_OUT,PLACES,PRACTICE,ordering} from './portrait-plan.js?play=4';
+import {DAYS_OUT,JOURNEYS,PLACES,PRACTICE,ordering} from './portrait-plan.js?play=4';
 
 const hiddenSymbols=new Set(['symbol_book','symbol_art','symbol_snack','symbol_calendar','check','postcard','hand','sound-gloss','sound-muted-gloss']);
 // Portrait artwork is bundled with the view. A cached classic manifest can still
@@ -23,7 +23,23 @@ let paths;
 export function installArt(manifest){paths=manifest;}
 export function artURL(id){
   const local=portraitArt[id]??(hiddenSymbols.has(id)?id:null);
+  if (portraitArt[id]) return new URL(`../portrait-assets/${local}.webp`,import.meta.url).href;
   return local?new URL(`../portrait-assets/${local}.png`,import.meta.url).href:paths?.[id]?.url;
+}
+export function portraitAssetURLs(){
+  const tasks=JOURNEYS.flatMap(journey=>journey.tasks);
+  const taskPictures=tasks.flatMap(task=>[
+    task.picture,task.delivery,...(task.items??[]),...(task.options??[]),...(task.rows??[])
+  ]);
+  const ids=[
+    ...Object.keys(portraitArt),...hiddenSymbols,...Object.values(PLACES).map(place=>place.art),
+    ...taskPictures.map(picture=>picture?.image),
+    'ui_train_car','day_sun','night_moon','cupcake','candy_flower','blueberries','sugar_stars'
+  ];
+  return [
+    ...ids.map(artURL).filter(Boolean),
+    ...['play-button-face','play-green-face'].map(name=>new URL(`../portrait-assets/${name}.png`,import.meta.url).href)
+  ];
 }
 export const art=(id,cls='')=>id&&artURL(id)?`<img class="${cls}" src="${artURL(id)}" alt="" draggable="false">`:'';
 const button=(action,label,{value,primary=false,image,cls='',aria}={})=>`<button type="button" class="control ${primary?'primary':''} ${cls}" data-action="${action}"

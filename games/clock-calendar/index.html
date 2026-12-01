@@ -7,16 +7,17 @@
     <meta name="theme-color" content="#28483d">
     <link rel="stylesheet" href="../../shared/game.css">
     <link rel="stylesheet" href="./portrait.css?play=4">
-  <link rel="stylesheet" href="../../shared/launch.css">
+  <link rel="stylesheet" href="../../shared/launch.css?v=2">
 </head>
 <body>
   <section class="game-launch game-launch--clock game-launch--portrait" aria-label="Clock &amp; Calendar Town loading screen">
-    <img class="launch-backdrop" src="./portrait-assets/clock-loading.png" alt="" fetchpriority="high" draggable="false">
+    <img class="launch-backdrop" src="./portrait-assets/clock-loading.webp" alt="" fetchpriority="high" draggable="false">
     <h1 class="launch-title">Clock &amp;<br>Calendar Town</h1>
     <div class="launch-actions">
       <div class="launch-loading">
         <p class="launch-label" role="status">Loading…</p>
         <div class="launch-track">
+          <span class="launch-fill" aria-hidden="true"></span>
           <progress class="launch-meter" max="100" value="0" aria-label="Loading game"></progress>
           <span class="launch-percent" aria-hidden="true">0%</span>
         </div>
@@ -24,8 +25,9 @@
       <button type="button" class="launch-retry" hidden>Try again</button>
     </div>
   </section>
-    <main id="game-root" aria-label="Clock and Calendar Town"><p class="startup">Opening the town…</p></main>
+    <main id="game-root" data-launch-inert inert aria-label="Clock and Calendar Town"><p class="startup">Opening the town…</p></main>
     <p id="clock-updates" class="sr" role="status" aria-live="polite"></p>
-    <script type="module" src="./src/portrait-game.js?play=4"></script>
+    <script src="../../shared/launch-watch.js"></script>
+    <script type="module" src="./src/portrait-game.js?play=5"></script>
 </body>
 </html>

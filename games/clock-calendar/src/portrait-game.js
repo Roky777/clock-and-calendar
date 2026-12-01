@@ -1,3 +1,4 @@
+import {coachHand, createCoach} from '../../../shared/coach.js';
 import {dragTime,formatDigital,handAngles,pointerAngle,snapTime,wrapDial} from './clockMath.js';
 import {MONTHS} from './calendarLogic.js';
 import {initBgMusic,setAudioMuted,sfx,stopBgMusic,unlockAudio} from './audio.js';
@@ -27,7 +28,7 @@ if(query.has('classic')||query.has('tracks')){
     if(!response.ok)throw new Error('Town artwork missing');
     mount(await response.json());
     setLaunchProgress(55);
-    await loadLaunchScene(root, portraitAssetURLs(), 55, ['600 1em Fredoka', '700 1em Fredoka']);
+    await loadLaunchScene(root, [coachHand, ...portraitAssetURLs()], 55, ['600 1em Fredoka', '700 1em Fredoka']);
     finishLaunch();
     if(window.parent!==window)window.parent.postMessage({source:'little-world-game',type:'ready'},location.origin);
   }catch(error){
@@ -70,6 +71,25 @@ function mount(assets){
   const save=()=>write(saveKey,plan);
   const announce=message=>{live.textContent=message;};
 
+  const coach=createCoach('clock');
+  function teachTask(){
+    if(screen!=='task')return coach.hide();
+    if(ordering(task)){
+      const next=task.items[state.filled.length];
+      if(!next)return coach.hide();
+      const target=selected===next.id?'[data-slot]:not(:disabled)':`[data-item="${next.id}"]`;
+      return coach.show('first-order',root.querySelector(target),
+        selected===next.id?'Tap the empty spot.':'Tap the picture that goes first.');
+    }
+    if(task.type==='clock'){
+      const ready=correctChoice(task,state);
+      const control=ready?'[data-action="confirm"]':'[data-dial]';
+      const prompt=ready?'Tap Set clock.':task.step===60?'Drag the short hand to the hour.':'Drag a hand, or use − and +.';
+      return coach.show('first-clock',root.querySelector(control),prompt);
+    }
+    coach.hide();
+  }
+
   function render(focus){
     root.dataset.screen=screen;
     if(screen==='town')root.innerHTML=townView(plan,tab,muted);
@@ -77,6 +97,7 @@ function mount(assets){
     if(screen==='task')root.innerHTML=taskView(journey,index,task,state,{muted,selected,notice,hint,activeHand});
     if(screen==='result')root.innerHTML=resultView(journey,index,task,muted);
     if(screen==='finish')root.innerHTML=finishView(journey,muted);
+    teachTask();
     if(focus){
       const target=root.querySelector(focus)||root.querySelector('h1');
       if(target?.matches('h1'))target.tabIndex=-1;
@@ -139,7 +160,10 @@ function mount(assets){
   }
 
   function check(value){
-    if(correctChoice(task,state,value))return finishTask();
+    if(correctChoice(task,state,value)){
+      if(task.type==='clock')coach.complete('first-clock');
+      return finishTask();
+    }
     if(task.board)return showStatus(task.type==='day'?'Look for the day after '+task.reference+'.':'Look for the month after '+task.reference+'.');
     if(task.bedtime)return showStatus('Let time pass until night.');
     if(task.type==='clock'){
@@ -161,6 +185,7 @@ function mount(assets){
     if(!putInOrder(task,state,item,slot)){
       return showStatus('Try a different one.');
     }
+    coach.complete('first-order');
     selected=notice='';
     hint=false;
     if(state.filled.length===task.items.length)return finishTask();
@@ -200,6 +225,7 @@ function mount(assets){
       root.querySelector(`[data-dial-hand="${hand}"]`)?.style.setProperty('--angle',angles[hand]+'rad');
       root.querySelector(`[data-action="hand"][data-value="${hand}"]`)?.setAttribute('aria-pressed',String(activeHand===hand));
     }
+    if(!dialDrag)teachTask();
   }
 
   function setMute(value){
